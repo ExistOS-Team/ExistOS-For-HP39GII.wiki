@@ -95,7 +95,7 @@ void keyboard_init();
 void key_scan();
 ```
 读取某个按键的状态，`key`为键值，可查看'hardware\include\keyboard.h'寻找对应的按键。
-```
+```c
 unsigned int is_key_down(keys key);
 ```
 
