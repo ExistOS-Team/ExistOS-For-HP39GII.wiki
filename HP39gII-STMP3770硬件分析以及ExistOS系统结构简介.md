@@ -12,12 +12,20 @@
 # OS Loader的设计
 &emsp;&emsp;在内部ROM执行完成跳转进入固件时，CPU执行在如下图所示的最简单的内存环境，程序的取指和执行只能在物理SRAM中，Nand上面的数据不能直接让CPU去执行，需要在SRAM中有相关的驱动去控制硬件寄存器、设定DMA通道将代码送入SRAM后CPU才能取指执行，而且最多每次仅能传送两三百KB大小的程序（除去驻留的驱动程序和其它数据），因此在编写的时候需要手动去将程序按固定块大小进行划分，运行时还要自己判断当前块是否执行结束，十分麻烦且效率不高。<br />&emsp;&emsp;
 
-![memStructure](https://user-images.githubusercontent.com/7540581/172667903-906dce75-d1ee-433a-8c80-4a53f0d86db0.png)
+![memStructure](https://user-images.githubusercontent.com/7540581/172708667-ddf6099e-1de7-47fb-982d-b030ea163ddb.png)
+
+
 <br />&emsp;&emsp;在本项目中，后期的开发会引入xcas（~6MB）、micropython(~1MB)等其它已有的开源组件，这些组件的大小也已超出了SRAM的512KB不能将其全部载入，同时这些组件内部有成百上千个函数和变量相互引用，倘若按照当前的内存环境手动去将其分段处理显然是非常麻烦的，同时512KB的ROM+RAM空间也难以进行开发，因此扩充直接寻址内存空间、实现动态加载是当前阶段首要的任务。
 <br />&emsp;&emsp;在ARM926EJ-S处理器的架构体系中，提供了一块硬件电路能帮助我们实现这一目的，这个硬件就是MMU（Memory Management Unit，内存管理单元），当配置好了和MMU相关的信息（页表）并激活MMU相关电路之后，机上的内存环境将变为如下图所示。
+<br />
 ![mmu1](https://user-images.githubusercontent.com/7540581/172703261-0c864e33-cf37-4e29-960f-7afca14bc74a.png)
+
 <br />&emsp;&emsp;在这里由于使用了内存分页和动态装载技术，SRAM上存储的将不是连续的程序或数据，而是以4KB（一个页的大小）为单位离散存储内存块，完整的连续的指令或数据实际上是存放在Flash上，因此在这里相当于把原本的SRAM当成了L2缓存使用，真正的RAM则是Flash。
-<br />&emsp;&emsp;此时CPU执行指令的过程为：首先CPU从内部的L1缓存中获取指令，若有着直接执行，若无则将寻址请求的虚拟地址向外发出到虚拟地址空间，MMU把收到虚拟地址进行查映射表（页表）寻找SRAM上有没有对应的内存块。如果有的话，MMU就将虚拟地址转发（重映射）到SRAM对应的物理地址，CPU直接就从SRAM取指令，同时缓存到L1 Cache内；如果没有，MMU返回失败，触发CPU的缺页异常机制，使CPU强制跳入异常处理程序，在这里的异常处理程序正是此处所编写好的OS Loader，Loader会查询异常内存位置，然后驱动Flash寻找对应的内存块将其拷贝进入SRAM中，重新设定MMU的页表，然后跳转回异常前的地址继续执行如此循环。
+<br />&emsp;&emsp;此时CPU执行指令的过程为：首先CPU从内部的L1缓存中获取指令，若有着直接执行，若无则将寻址请求的虚拟地址向外发出到虚拟地址空间，MMU把收到虚拟地址进行查映射表（页表）寻找SRAM上有没有对应的内存块。如果有的话，MMU就将虚拟地址转发（重映射）到SRAM对应的物理地址，CPU直接就从SRAM取指令，同时缓存到L1 Cache内；如果没有，MMU返回失败，触发CPU的缺页异常机制，使CPU强制跳入异常处理程序，在这里的异常处理程序正是此处所编写好的OS Loader，Loader会查询异常内存位置，然后驱动Flash寻找对应的内存块将其拷贝进入SRAM中，重新设定MMU的页表，然后跳转回异常前的地址继续执行如此循环，如下图所示。
+<br />&emsp;&emsp;因此，在系统正常运行的过程中，OS Loader中的置换算法和相关存储驱动是实现动态载入和虚拟内存的关键之一，是不可能发生缺页异常，故在第一阶段程序中将其驻留在SRAM中待命，同时从下图也可以看出顶层系统平坦宽广的内存运行环境，实际上需要底层相关软硬件的配合才能有序地实现和运作。
 <br />&emsp;&emsp;
-![vmemmap01](https://user-images.githubusercontent.com/7540581/172653246-c87243b5-1b0f-41ab-af16-d6442910e6d3.png)
+
+![vmemmap01](https://user-images.githubusercontent.com/7540581/172708564-9def4de7-b007-4846-956e-77fa0ad30537.png)
+
+
 
