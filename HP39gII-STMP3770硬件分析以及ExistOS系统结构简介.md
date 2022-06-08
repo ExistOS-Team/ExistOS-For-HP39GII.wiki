@@ -15,7 +15,7 @@
 ![memStructure](https://user-images.githubusercontent.com/7540581/172708667-ddf6099e-1de7-47fb-982d-b030ea163ddb.png)
 
 
-<br />&emsp;&emsp;在本项目中，后期的开发会引入xcas（~6MB）、micropython(~1MB)等其它已有的开源组件，这些组件的大小也已超出了SRAM的512KB不能将其全部载入，同时这些组件内部有成百上千个函数和变量相互引用，倘若按照当前的内存环境手动去将其分段处理显然是非常麻烦的，同时512KB的ROM+RAM空间也难以进行开发，因此扩充直接寻址内存空间、实现动态加载是当前阶段首要的任务。
+<br />&emsp;&emsp;在本项目中，后期的开发会引入xcas（~6MB）、micropython(~1MB)等其它已有的开源组件，这些组件的大小也已超出了SRAM的512KB不能将其全部载入，同时这些组件内部有成百上千个函数和变量相互引用，倘若按照当前的内存环境手动去将其分段处理显然是非常麻烦的，此外512KB的ROM+RAM空间也难以进行开发，因此扩充直接寻址内存空间、实现动态加载是当前阶段首要的任务。
 <br />&emsp;&emsp;在ARM926EJ-S处理器的架构体系中，提供了一块硬件电路能帮助我们实现这一目的，这个硬件就是MMU（Memory Management Unit，内存管理单元），当配置好了和MMU相关的信息（页表）并激活MMU相关电路之后，机上的内存环境将变为如下图所示。
 <br />
 ![mmu1](https://user-images.githubusercontent.com/7540581/172703261-0c864e33-cf37-4e29-960f-7afca14bc74a.png)
