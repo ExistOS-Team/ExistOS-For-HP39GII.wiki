@@ -10,5 +10,9 @@
 <br />&emsp;&emsp;根据上述已知的硬件环境，系统的开发分为两个阶段，第一个阶段主要是完成底层硬件的驱动(Flash、IO、LCD等)以及突破512KB SRAM空间的限制，在第一阶段的开发中程序完全跑在这512KB的SRAM中，因此若编译的固件越大，剩余的SRAM就变得越少，故在此阶段仅保留系统运行时必要的硬件驱动和承载第二阶段系统内核的必备的算法。该阶段所编写的代码放在OSLoader目录下。
 <br />&emsp;&emsp;第二阶段则是在第一阶段OSLoader的承载之下进行开发，此时得力于ARM CPU内部的MMU和OSLoader内部虚拟内存管理器(vmMgr)，在该阶段能够拥有较大的可直接寻址内存，目前配置为18MB(10MB ROM + 8MB RAM)，这个配置在系统内核等方面的开发也基本够用了，具体可以在OSloader配置中进行微调。
 # OS Loader的设计
+&emsp;&emsp;在内部ROM执行完成跳转进入固件时，CPU执行在如下图所示的最简单的内存环境，程序的取值和执行只能在物理SRAM中，Nand上面的数据不能直接让CPU去执行，需要在SRAM中有相关的驱动去控制硬件寄存器、设定DMA通道将代码送入SRAM后CPU才能取值执行，而且最多每次仅能传送两三百KB大小的程序（除去驻留的驱动程序和其它数据），因此在编写的时候需要手动去将程序按固定块大小进行划分，运行时还要自己判断当前块是否执行完了，十分麻烦且效率不高。<br />&emsp;&emsp;
+![memStructure](https://user-images.githubusercontent.com/7540581/172667903-906dce75-d1ee-433a-8c80-4a53f0d86db0.png)
+
+<br />&emsp;&emsp;
 ![vmemmap01](https://user-images.githubusercontent.com/7540581/172653246-c87243b5-1b0f-41ab-af16-d6442910e6d3.png)
 
