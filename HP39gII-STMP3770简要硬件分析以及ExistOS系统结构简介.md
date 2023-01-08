@@ -1,3 +1,7 @@
+> 本文作者：[Repeerc](https://github.com/Repeerc)  
+> 原始版本：https://github.com/ExistOS-Team/ExistOS-For-HP39GII/wiki/HP39gII-STMP3770%E7%AE%80%E8%A6%81%E7%A1%AC%E4%BB%B6%E5%88%86%E6%9E%90%E4%BB%A5%E5%8F%8AExistOS%E7%B3%BB%E7%BB%9F%E7%BB%93%E6%9E%84%E7%AE%80%E4%BB%8B/3b061f58650123875b9377ba94edbc93f9ae28e8  
+> 同载于：知乎专栏 https://zhuanlan.zhihu.com/p/526237650
+
 # 前言
 HP39gII使用的SoC为STMP3770，内部的CPU为ARM926EJ-S，因此在开发流程上和普通的ARM嵌入式平台开发大致一样。唯一的难点则是在于其小的可怜的物理内存（可直接寻址物理内存）仅仅只有512KB，即片内的SRAM，也就是说在开始阶段开发时，固件ROM和运行的RAM加起来不得超过512KB。同时机上配置的128MB的NAND Flash由于其自身的特性是按页（2KB）读写，按块（128KB）擦除，并且可靠性低需要ECC数据校验，数据和地址传输共用同一条总线进行时分复用，读写时需要搭配专门控制器，导致存储在上面的机器指令不能直接由CPU直接取指令执行，故不算入可直接寻址物理内存。
 
