@@ -1,0 +1,37 @@
+<svg width="700" height="600" xmlns="http://www.w3.org/2000/svg">
+ <g id="Layer_1">
+  <title>Layer 1</title>
+  <rect id="svg_2" height="150" width="380" y="30" x="10" fill-opacity="0" stroke-width="4" stroke="#ed7d31" fill="#888"/>
+  <rect id="svg_3" height="120" width="240" y="470" x="450" fill-opacity="0" stroke-width="4" stroke="#ed7d31" fill="#888"/>
+  <path stroke-dasharray="2,2" transform="rotate(-90, 476.5, 155.5)" id="svg_4" d="m459.50001,155.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#ff0000" fill="#888"/>
+  <rect id="svg_5" height="110" width="300" y="280" x="250" stroke-width="5" stroke="#2f2f8f" fill="#deebf744"/>
+  <rect id="svg_6" height="60" width="130" y="470" x="255" stroke-width="5" stroke="#2f2f8f" fill="#deebf744"/>
+  <rect id="svg_7" height="310" width="190" y="280" x="10" stroke-width="5" stroke="#70ad47" fill="#e2f0d944"/>
+  <path stroke-dasharray="2,2" transform="rotate(-90, 476.5, 65.5)" id="svg_8" d="m459.50001,65.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#ed7d31" fill="#888"/>
+  <path stroke-dasharray="2,2" transform="rotate(-90, 476.5, 110.5)" id="svg_9" d="m459.50001,110.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#4472c4" fill="#888"/>
+  <text stroke-opacity="0" xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="40" id="svg_11" y="150" x="47" stroke-width="0" stroke="#888" fill="#888">(480MHz Max.)</text>
+  <text stroke-opacity="0" xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="40" id="svg_12" y="90" x="33" stroke-width="0" stroke="#888" fill="#888">CPU:ARM926EJ-S</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="30" id="svg_13" y="520" x="483" stroke-opacity="0" stroke-width="0" stroke="#888" fill="#888">NAND Flash</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="30" id="svg_14" y="560" x="455" stroke-opacity="0" stroke-width="0" stroke="#888" fill="#888">(128MB 33MHz)</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="14" id="svg_15" y="310" x="257" stroke-opacity="0" stroke-width="0" stroke="#888" fill="#888">Peripherals and hardware registers</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="30" id="svg_16" y="360" x="290" stroke-opacity="0" stroke-width="0" stroke="#888" fill="#888">外设硬件寄存器</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="30" id="svg_17" y="510" x="290" stroke-opacity="0" stroke-width="0" stroke="#888" fill="#888">DMA</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="30" id="svg_19" y="394" x="66" stroke-opacity="0" stroke-width="0" stroke="#888" fill="#888">SRAM</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="30" id="svg_20" y="438" x="59" stroke-opacity="0" stroke-width="0" stroke="#888" fill="#888">512KB</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="16" id="svg_21" y="490" x="45" stroke-opacity="0" stroke-width="0" stroke="#888" fill="#888">(240Mhz Max.)</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="30" id="svg_22" y="77" x="512" stroke-opacity="0" stroke-width="0" stroke="#888" fill="#888">读取Read</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="30" id="svg_23" y="122" x="512" stroke-opacity="0" stroke-width="0" stroke="#888" fill="#888">写入Write</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="30" id="svg_24" y="167" x="512" stroke-opacity="0" stroke-width="0" stroke="#888" fill="#888">控制Control</text>
+  <path stroke-dasharray="2,2" transform="rotate(180, 499.5, 428.5)" id="svg_25" d="m482.50001,428.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#ff0000" fill="#888"/>
+  <path stroke-dasharray="2,2" transform="rotate(180, 319.5, 428.5)" id="svg_26" d="m302.50001,428.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#ff0000" fill="#888"/>
+  <path stroke-dasharray="2,2" transform="rotate(-90, 414.5, 482.5)" id="svg_27" d="m397.50001,482.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#ed7d31" fill="#888"/>
+  <path stroke-dasharray="2,2" transform="rotate(-90, 224.5, 479.5)" id="svg_28" d="m207.50001,479.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#ed7d31" fill="#888"/>
+  <path stroke-dasharray="2,2" transform="rotate(90, 419.5, 523.5)" id="svg_29" d="m402.50001,523.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#4472c4" fill="#888"/>
+  <path stroke-dasharray="2,2" transform="rotate(90, 229.5, 523.5)" id="svg_30" d="m212.50001,523.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#4472c4" fill="#888"/>
+  <path stroke-dasharray="2,2" id="svg_31" d="m342.50001,228.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#ed7d31" fill="#888"/>
+  <path stroke-dasharray="2,2" transform="rotate(180, 309.5, 233.5)" id="svg_32" d="m292.50001,233.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#4472c4" fill="#888"/>
+  <path stroke-dasharray="2,2" id="svg_35" d="m117.50001,228.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#ed7d31" fill="#888"/>
+  <path stroke-dasharray="2,2" transform="rotate(180, 84.5, 233.5)" id="svg_36" d="m67.50001,233.4496l17,-20.9496l17,20.9496l-8.5,0l0,21.05041l-17,0l0,-21.05041l-8.5,0z" fill-opacity="0" stroke-width="5" stroke="#4472c4" fill="#888"/>
+ </g>
+
+</svg>

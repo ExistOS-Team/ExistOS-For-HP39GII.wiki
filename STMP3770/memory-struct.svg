@@ -1,22 +1,22 @@
 <svg width="600" height="800" xmlns="http://www.w3.org/2000/svg">
  <g id="Layer_1">
   <title>Layer 1</title>
-  <rect stroke-width="4" id="svg_1" height="780" width="200" y="10" x="200" stroke="#ed7d3144" fill="#0000"/>
-  <rect fill="#fbe5d644" stroke="#ed7d3144" stroke-width="4" x="200" y="10" width="200" height="60" id="svg_2"/>
-  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_3" y="22" x="50" stroke-width="0" stroke="#ed7d3144" fill="#333">0x00000000</text>
-  <rect id="svg_5" height="70" width="200" y="380" x="200" stroke-width="4" stroke="#ed7d3144" fill="#fbe5d644"/>
-  <rect id="svg_6" height="70" width="200" y="720" x="200" stroke-width="4" stroke="#ed7d3144" fill="#fbe5d644"/>
-  <text style="cursor: move;" xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_7" y="82" x="50" stroke-width="0" stroke="#ed7d3144" fill="#333">0x00080000</text>
-  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_8" y="392" x="50" stroke-width="0" stroke="#ed7d3144" fill="#333">0x80000000</text>
-  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_9" y="52" x="410" stroke-width="0" stroke="#ed7d3144" fill="#333">512KB SRAM</text>
-  <text style="cursor: move;" xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_10" y="792" x="50" stroke-width="0" stroke="#ed7d3144" fill="#333">0xFFFFFFFF</text>
-  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="16" id="svg_12" y="388" x="410" stroke-width="0" stroke="#ed7d3144" fill="#333">Peripherals and</text>
-  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="16" id="svg_13" y="404" x="410" stroke-width="0" stroke="#ed7d3144" fill="#333">hardware registers</text>
-  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_14" y="448" x="410" stroke-width="0" stroke="#ed7d3144" fill="#333">外设硬件寄存器</text>
-  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="16" id="svg_15" y="728" x="410" stroke-width="0" stroke="#ed7d3144" fill="#333">64KB Mask ROM</text>
-  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_16" y="788" x="410" stroke-width="0" stroke="#ed7d3144" fill="#333">64KB 掩膜 ROM</text>
-  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_17" y="462" x="50" stroke-width="0" stroke="#ed7d3144" fill="#333">0x8008####</text>
-  <text style="cursor: move;" xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_18" y="732" x="50" stroke-width="0" stroke="#ed7d3144" fill="#333">0xFFFF0000</text>
+  <rect stroke-width="4" id="svg_1" height="780" width="200" y="10" x="200" stroke="#ed7d31" fill="#0000"/>
+  <rect fill="#fbe5d688" stroke="#ed7d31" stroke-width="4" x="200" y="10" width="200" height="60" id="svg_2"/>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_3" y="22" x="50" stroke-width="0" stroke="#ed7d31" fill="#888">0x00000000</text>
+  <rect id="svg_5" height="70" width="200" y="380" x="200" stroke-width="4" stroke="#ed7d31" fill="#fbe5d688"/>
+  <rect id="svg_6" height="70" width="200" y="720" x="200" stroke-width="4" stroke="#ed7d31" fill="#fbe5d688"/>
+  <text style="cursor: move;" xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_7" y="82" x="50" stroke-width="0" stroke="#ed7d31" fill="#888">0x00080000</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_8" y="392" x="50" stroke-width="0" stroke="#ed7d31" fill="#888">0x80000000</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_9" y="52" x="410" stroke-width="0" stroke="#ed7d31" fill="#888">512KB SRAM</text>
+  <text style="cursor: move;" xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_10" y="792" x="50" stroke-width="0" stroke="#ed7d31" fill="#888">0xFFFFFFFF</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="16" id="svg_12" y="388" x="410" stroke-width="0" stroke="#ed7d31" fill="#888">Peripherals and</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="16" id="svg_13" y="404" x="410" stroke-width="0" stroke="#ed7d31" fill="#888">hardware registers</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_14" y="448" x="410" stroke-width="0" stroke="#ed7d31" fill="#888">外设硬件寄存器</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="16" id="svg_15" y="728" x="410" stroke-width="0" stroke="#ed7d31" fill="#888">64KB Mask ROM</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_16" y="788" x="410" stroke-width="0" stroke="#ed7d31" fill="#888">64KB 掩膜 ROM</text>
+  <text xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_17" y="462" x="50" stroke-width="0" stroke="#ed7d31" fill="#888">0x8008####</text>
+  <text style="cursor: move;" xml:space="preserve" text-anchor="start" font-family="'Noto Sans Mono'" font-size="24" id="svg_18" y="732" x="50" stroke-width="0" stroke="#ed7d31" fill="#888">0xFFFF0000</text>
  </g>
 
 </svg>
