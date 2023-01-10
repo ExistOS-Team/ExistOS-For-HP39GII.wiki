@@ -16,19 +16,19 @@ Unless otherwise specified, the following steps assume that you are already in t
 ### Notes
 
 The main environments used by the developers of this project are:
--Windows 10
-   -Windows 11
+- Windows 10
+  - Windows 11
 - Debian
-   - Ubuntu
--Arch Linux
-   -Manjaro
--NixOS
+  - Ubuntu
+- Arch Linux
+  - Manjaro
+- NixOS
 
 The following environments are not supported:
--Windows 8.1
-   - Windows Vista and earlier
--CentOS
--Apline
+- Windows 8.1
+  - Windows Vista and earlier
+- CentOS
+- Apline
 
 ### Prerequisites
 
